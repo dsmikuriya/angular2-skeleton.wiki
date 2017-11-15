@@ -5,3 +5,4 @@
 | angularjs2のskeletonはどうやって作るのか | 標準搭載(Angular CLI)のngコマンドによって作成できる |
 | componentはどうやって作るのか | 標準搭載(Angular CLI)のngコマンドによって作成できる |
 | ベースとなるcssをstyle.cssからbootstrapに変更したい | .angular-cli.jsonのstylesにダウンロードしたcssを明記しサーバ再起動 |
+| pathのルーティング機能はどうやって追加するのか | routing用のモジュールを作成すること。<br>https://github.com/angular/angular/blob/master/aio/content/examples/toh-pt6/src/app/app-routing.module.ts<br>app.component.htmlのコンテンツ可変箇所にrouter-outletタグを挿入しておくこと |
